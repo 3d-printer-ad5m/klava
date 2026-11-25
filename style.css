@@ -4,3 +4,15 @@ h2 { font-size: 21px; margin-top: 32px; }
 .muted { color: #6e6e73; }
 a { color: #0066cc; }
 @media (prefers-color-scheme: dark) { body { background: #000; color: #f5f5f7; } .muted { color: #a1a1a6; } a { color: #2997ff; } }
+.home { max-width: 1200px; }
+.home main { max-width: 720px; margin: 0 auto; }
+.hero { text-align: center; padding: 24px 0 8px; }
+.hero .icon { border-radius: 25px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.hero h1 { font-size: 44px; margin: 20px 0 8px; letter-spacing: -0.02em; }
+.lead { font-size: 21px; max-width: 620px; margin: 0 auto 20px; color: #6e6e73; }
+.badge img { display: inline-block; }
+.shots { display: flex; gap: 16px; overflow-x: auto; padding: 24px 4px; scroll-snap-type: x mandatory; justify-content: safe center; }
+.shots img { flex: 0 0 auto; width: 220px; height: auto; border-radius: 18px; scroll-snap-align: center; }
+.features { padding-left: 20px; }
+.features li { margin: 10px 0; }
+@media (prefers-color-scheme: dark) { .lead { color: #a1a1a6; } }
